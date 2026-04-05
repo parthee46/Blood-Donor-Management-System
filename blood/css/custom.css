@@ -1,0 +1,254 @@
+/* Additional CSS styles for Blood Donor Management System */
+
+/* Blood Group Color Schemes */
+.bg-o-positive { background-color: #e74c3c !important; color: white !important; }
+.bg-o-negative { background-color: #c0392b !important; color: white !important; }
+.bg-a-positive { background-color: #3498db !important; color: white !important; }
+.bg-a-negative { background-color: #2980b9 !important; color: white !important; }
+.bg-b-positive { background-color: #e67e22 !important; color: white !important; }
+.bg-b-negative { background-color: #d35400 !important; color: white !important; }
+.bg-ab-positive { background-color: #9b59b6 !important; color: white !important; }
+.bg-ab-negative { background-color: #8e44ad !important; color: white !important; }
+
+/* Card Styles */
+.mycard {
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    border: none;
+}
+
+.dashboard-card {
+    border-radius: 10px;
+    transition: transform 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Status Indicators */
+.status-active {
+    color: #28a745 !important;
+    font-weight: bold;
+}
+
+.status-inactive {
+    color: #dc3545 !important;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: #ffc107 !important;
+    font-weight: bold;
+}
+
+.status-approved {
+    color: #28a745 !important;
+    font-weight: bold;
+}
+
+.status-rejected {
+    color: #dc3545 !important;
+    font-weight: bold;
+}
+
+/* Blood Group Badges */
+.blood-group-badge {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 20px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+/* Table Enhancements */
+.table-menu-button {
+    padding: 10px;
+}
+
+.radius-4 {
+    border-radius: 4px;
+}
+
+/* Show Page Styling */
+.show-page .text-lq {
+    font-weight: bold;
+    color: #495057;
+    background-color: #f8f9fa;
+    padding: 8px;
+    border-radius: 4px 0 0 4px;
+}
+
+.show-page .text-la {
+    color: #212529;
+    padding: 8px;
+    background-color: #ffffff;
+    border-radius: 0 4px 4px 0;
+    border-left: 3px solid #dee2e6;
+}
+
+/* Card Border Colors */
+.donor-card {
+    border-left: 4px solid #e74c3c;
+}
+
+.recipient-card {
+    border-left: 4px solid #3498db;
+}
+
+.inventory-card {
+    border-left: 4px solid #e67e22;
+}
+
+.request-card {
+    border-left: 4px solid #9b59b6;
+}
+
+/* Form Enhancements */
+.form-control:focus {
+    border-color: #e74c3c;
+    box-shadow: 0 0 0 0.2rem rgba(231, 76, 60, 0.25);
+}
+
+.btn-primary {
+    background-color: #e74c3c;
+    border-color: #e74c3c;
+}
+
+.btn-primary:hover {
+    background-color: #c0392b;
+    border-color: #c0392b;
+}
+
+/* Info Boxes */
+.info-box {
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* Alert Styling */
+.alert {
+    border-radius: 8px;
+    border: none;
+}
+
+/* Sidebar Enhancements */
+.main-sidebar {
+    background: linear-gradient(180deg, #343a40 0%, #2c3135 100%);
+}
+
+.brand-link {
+    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    color: white !important;
+    text-decoration: none !important;
+}
+
+.brand-link:hover {
+    color: #f8f9fa !important;
+}
+
+/* Navigation Menu */
+.nav-sidebar .nav-link {
+    color: #c2c7d0;
+    transition: all 0.3s;
+}
+
+.nav-sidebar .nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-sidebar .nav-link.active {
+    color: #ffffff;
+    background-color: #e74c3c;
+}
+
+/* Blood Compatibility Chart */
+.compatibility-chart {
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+/* Emergency Alert Box */
+.emergency-alert {
+    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    color: white;
+    border-radius: 10px;
+    padding: 15px;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .blood-group-badge {
+        font-size: 12px;
+        padding: 3px 8px;
+    }
+    
+    .dashboard-card {
+        margin-bottom: 15px;
+    }
+    
+    .show-page .text-lq,
+    .show-page .text-la {
+        border-radius: 4px;
+        margin-bottom: 5px;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #e74c3c;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Footer Styling */
+.main-footer {
+    background: linear-gradient(90deg, #2c3e50, #34495e);
+    color: #ecf0f1;
+    border-top: 3px solid #e74c3c;
+}
+
+.main-footer a {
+    color: #e74c3c;
+}
+
+.main-footer a:hover {
+    color: #c0392b;
+}
+
+/* Print Styles */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    
+    .blood-group-badge {
+        background-color: #333 !important;
+        color: white !important;
+    }
+    
+    .mycard {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}

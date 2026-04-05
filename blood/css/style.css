@@ -1,0 +1,31 @@
+/*
+[class*=sidebar-dark-] {
+    background-color: #1e1bd7;
+}
+*/
+.mycard .card-header{
+    background-color: #337ab7;
+}
+.mycard .card-header .card-title{
+    color: #fff;
+}
+.card-body .show-page label.text-la{
+font-weight: normal;
+}
+
+/*------------------------show page---------*/
+.card-body .show-page
+{
+    border-bottom: 1px solid #dee2e6;
+    margin-bottom:0px;
+}
+.card-body .show-page label.text-lq{
+    background-color:#337ab729;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+.card-body .show-page label.text-la{
+    font-weight: normal;
+    padding-top:10px;
+    padding-bottom:10px;
+}
